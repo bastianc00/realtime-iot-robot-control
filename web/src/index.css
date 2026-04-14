@@ -1,0 +1,129 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0f1a;
+  --surface: #111827;
+  --surface2: #1e2a3a;
+  --border: #1e3050;
+  --text: #e2e8f0;
+  --text-muted: #4a6a8a;
+  --accent: #3b82f6;
+  --ok: #22c55e;
+  --warn: #f59e0b;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+.app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 16px;
+  gap: 16px;
+}
+
+.header {
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Status bar */
+.status-bar {
+  display: flex;
+  gap: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 24px;
+}
+
+.status-dot-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-ok  { background: var(--ok);   box-shadow: 0 0 6px var(--ok); }
+.dot-off { background: #374151; }
+
+.status-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Banners */
+.banner {
+  width: 100%;
+  max-width: 340px;
+  text-align: center;
+  font-size: 0.82rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid;
+}
+
+.banner-warn {
+  background: #1c1400;
+  border-color: #78350f;
+  color: var(--warn);
+}
+
+.banner-ok {
+  background: #0a1f0a;
+  border-color: #14532d;
+  color: var(--ok);
+}
+
+/* Main joystick area */
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Footer */
+.footer {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.cmd-label {
+  color: var(--accent);
+  font-family: monospace;
+  font-weight: 600;
+}
